@@ -1,0 +1,19 @@
+h1{
+ text-align: center;
+}
+ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+body{
+    background-color: azure;
+}
+article {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    overflow-wrap: normal;
+}
+
